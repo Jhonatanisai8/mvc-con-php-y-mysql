@@ -2,9 +2,11 @@
 
 class   Model
 {
-    protected $bd;
+    /** @var PDO $db * */
+    protected $db;
+
     public function __construct()
     {
-        $this->bd = DataBase::getInstance();
+        $this->db = DataBase::getInstance();
     }
 }

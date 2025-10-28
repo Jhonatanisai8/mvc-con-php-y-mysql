@@ -2,7 +2,7 @@
 
 class Controller
 {
-    protected function view($view, $data = array())
+    protected function view($view, $data = [])
     {
         extract($data);
         require_once "../app/views/{$view}.php";

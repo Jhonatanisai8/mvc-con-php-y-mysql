@@ -1,6 +1,6 @@
 <?php
-spl_autoload(function ($class) {
-    $paths = ["core", "App/Controllers", "App/Models"];
+spl_autoload_register(function ($class) {
+    $paths = ["core", "app/controller", "App/models"];
     foreach ($paths as $path) {
         $file = __DIR__ . "/../$path/$class.php";
         if (file_exists($file)) {
